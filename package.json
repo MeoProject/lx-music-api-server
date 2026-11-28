@@ -1,0 +1,19 @@
+{
+  "name": "lx-music-api-server",
+  "version": "3.0.3",
+  "description": "Unofficial LX Music 's Backend. Uses: FastAPI, Uvicorn, Aiohttp",
+  "main": "main.py",
+  "scripts": {
+    "start": "uv run main.py",
+    "clean": "python clean.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeoProject/lx-music-api-server.git"
+  },
+  "keywords": [
+    "music"
+  ],
+  "author": "MeoProject",
+  "license": "MIT"
+}
