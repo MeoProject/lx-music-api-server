@@ -14,7 +14,7 @@ dependencies = [
     "orjson>=3.11.3",
     "loguru>=0.7.3",
     "xmltodict>=1.0.2",
-    "apscheduler==3.11.2",
+    "apscheduler==3.11.3",
     "fastapi==0.128.0",
     "asyncio>=4.0.0",
 ]
